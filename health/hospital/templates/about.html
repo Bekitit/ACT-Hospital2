@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT Hospital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(28, 72, 110);">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">ACT Hospital</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="{%url 'home_url'%}">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="{%url 'about_url'%}">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{%url 'contact_url'%}">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container mt-5">
+    <h1 class="text-center fw-bold mb-5" style="color: rgb(26, 86, 140);">About Us</h1>
+    <div class="row align-items-center g-4">
+        
+        <div class="col-lg-6">
+            <p class="lead text-muted">
+                ACT Hospital is committed to providing high-quality, compassionate healthcare services to our community. 
+                Our team of skilled doctors, nurses, and healthcare professionals work tirelessly to ensure that every patient 
+                receives personalized and attentive care. Equipped with state-of-the-art facilities and advanced medical technology, 
+                we offer a wide range of services including preventive care, diagnostics, emergency services, and specialized treatments. 
+                Our mission is to promote wellness, prevent illness, and provide support to patients and their families in a safe, 
+                comfortable, and professional environment.
+            </p>
+        </div>
+
+        
+        <div class="col-lg-6">
+            <img src="https://media.istockphoto.com/id/2227706822/photo/hospital-waiting-room-with-many-empty-chairs.jpg?s=612x612&w=0&k=20&c=N-vIS9lxrwPdEw12hEaD7QTxbtM5cmHBv6VtJXUC0FI=" 
+                 alt="Hospital" 
+                 class="img-fluid rounded shadow">
+        </div>
+    </div>
+</div>
+
+
+<footer class="p-3 text-white text-center mt-5" style="background-color: rgb(15, 54, 89);">
+    <p>
+        © 2025 ACT Hospital | All Rights Reserved
+    </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

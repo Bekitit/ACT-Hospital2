@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT Hospital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(28, 72, 110);">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">ACT Hospital</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="{%url 'about_url'%}">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{%url 'about_url'%}">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{%url 'contact_url'%}">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="container mt-4">
+    <h1 class="text-center fw-bold" style="color: rgb(26, 86, 140);">
+        Welcome to ACT Hospital
+    </h1>
+</div>
+
+<div class="container mt-5">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-6 col-md-7">
+            <p class="lead text-center " style="color: rgb(9, 48, 85);">
+                Your health is our top priority. At ACT Hospital, we are dedicated to providing compassionate,
+                reliable, and state-of-the-art healthcare services to every patient who walks through our doors.
+                Our team of highly skilled medical professionals, including doctors, nurses, and support staff, 
+                works tirelessly to ensure that you receive personalized care tailored to your needs.
+                We are committed to not only treating illnesses but also promoting overall wellness,
+                preventive care, and patient education. 
+                
+            </p>
+        </div>
+        <div class="col-lg-6 col-md-5">
+            <img 
+              src="https://media.istockphoto.com/id/2227706822/photo/hospital-waiting-room-with-many-empty-chairs.jpg?s=612x612&w=0&k=20&c=N-vIS9lxrwPdEw12hEaD7QTxbtM5cmHBv6VtJXUC0FI=" 
+              class="img-fluid rounded shadow"
+              alt="Hospital waiting room"
+            >
+        </div>
+
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row align-items-center">
+        <div class="col-lg-4 col-md-6">
+            <div class="card">
+                <img style="height: 250px;" src="https://media.istockphoto.com/id/2217161786/photo/happy-group-of-healthcare-workers-smiling-at-the-hospital.jpg?s=612x612&w=0&k=20&c=8_VHEmcE_vY0CrYR1UU6gaLLlww0UiLHMt6hd1bAMb4=" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Available Doctors</h5>
+                    <p class="card-text">Meet our professional and experienced doctors from different departments.</p>
+                    <a href="{%url 'doctors_url'%}" class="btn btn-success w-100">View Doctors</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="card">
+                <img style="height: 250px;" src="https://media.istockphoto.com/id/1331650088/photo/the-team-leader-is-speaking-through-a-walkie-talkie-at-the-construction-site.jpg?s=612x612&w=0&k=20&c=90mSCKMm-YJbFSu4OQcrvuRsFCbtq_66RYxr5MxaAGs=" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Our Services</h5>
+                    <p class="card-text">Discover the medical services we provide for patient care.</p>
+                    <a href="{%url 'services_url'%}" class="btn btn-secondary w-100">View Services</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+            <div class="card">
+                <img style="height: 250px;" src="https://media.istockphoto.com/id/2250510236/vector/hospital-departments-line-icon-set-32-icons.jpg?s=612x612&w=0&k=20&c=ouCUnlgGyh2glyJJMWIGDraXkM_fBkFfl28mXYmT3_A=" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Our Departments</h5>
+                    <p class="card-text">Explore our hospital departments and specialized medical units.</p>
+                    <a href="{%url 'departments_url'%}" class="btn btn-primary w-100">View Departments</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="p-3 text-white text-center mt-4" style="background-color:rgb(15, 54, 89) ;">
+        <p>
+            © 2025 ACT Hospital | All Rights Reserved
+        </p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
